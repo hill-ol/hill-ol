@@ -29,4 +29,4 @@ I'm a third-year Computer Science and Mathematics student at Northeastern Univer
 
 ## Let's Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/olivia-hill0)  
-[Portfolio](https://home-directory.vercel.app) · hill.ol@northeastern.edu
+[Portfolio](https://oliviahill.dev) · hill.ol@northeastern.edu
